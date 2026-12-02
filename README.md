@@ -66,4 +66,4 @@ GEO works too: any matrix with HGNC gene symbols as rows and TPM, counts or log2
 - Research and educational use only. Not for clinical decisions.
 
 ## Author
-Laks, Bioengineering, SIMATS Engineering, Chennai
+Lakshitha Manivannae , Bioengineering, SIMATS Engineering, Chennai
